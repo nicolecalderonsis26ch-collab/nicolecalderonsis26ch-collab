@@ -1,6 +1,6 @@
 # NICOLE HALE CALDERON KANCHI
 ## BIOGRAFIA
-![alt text](image.png)
+
 >Joven de 18 años, responsable y comprometida con su crecimiento personal y profesional. Se caracteriza por su disciplina, perseverancia y deseo constante de superación. Desde temprana edad ha demostrado interés tanto por el área de la salud como por la tecnología, lo que refleja su personalidad versátil y su capacidad de adaptarse a distintos campos del conocimiento.
 
 Es una persona con vocación de servicio, sensibilidad humana y pensamiento analítico, cualidades que fortalecen su perfil integral. Siempre busca aprender algo nuevo, no solo en el ámbito académico, sino también en las experiencias que la vida le ofrece día a día.
